@@ -2,7 +2,7 @@
   "name": "pur",
   "package": "pur",
   "version": "1.0.0",
-  "title": "مكتبة pur — مكتبة pur للغة APL للغة APL",
+  "title": "مكتبة pur للغة APL",
   "description": "مكتبة pur للغة APL. كلمات عربية للغة APL تلف حزمة pur.",
   "entry": "pur_funcs.py",
   "license": "PSF-2.0",
