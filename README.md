@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة pur للغة APL
 
 مكتبة pur للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pur`.
